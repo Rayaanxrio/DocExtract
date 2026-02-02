@@ -1,0 +1,54 @@
+================================================================================
+                              SAMPLE INVOICE
+================================================================================
+
+                         ACME CORPORATION
+                      123 Business Street
+                    New York, NY 10001
+                    Phone: (555) 123-4567
+                    Email: billing@acme.com
+
+--------------------------------------------------------------------------------
+                              INVOICE
+--------------------------------------------------------------------------------
+
+Invoice Number: INV-2026-0042
+Invoice Date: January 15, 2026
+Due Date: February 15, 2026
+
+Bill To:
+    TechStart Inc.
+    456 Innovation Drive
+    San Francisco, CA 94102
+    Attn: John Smith
+
+--------------------------------------------------------------------------------
+                           DESCRIPTION
+--------------------------------------------------------------------------------
+
+Item                              Quantity    Unit Price      Amount
+--------------------------------------------------------------------------------
+Software Development Services         40 hrs      $150.00    $6,000.00
+Cloud Infrastructure Setup             1           $500.00      $500.00
+Database Migration                     1         $1,200.00    $1,200.00
+Technical Documentation               20 hrs       $75.00    $1,500.00
+
+--------------------------------------------------------------------------------
+                                        Subtotal:             $9,200.00
+                                        Tax (8.5%):             $782.00
+                                        ================================
+                                        TOTAL DUE:            $9,982.00
+--------------------------------------------------------------------------------
+
+Payment Terms: Net 30
+Payment Methods: Bank Transfer, Check, Credit Card
+
+Bank Details:
+    Bank Name: First National Bank
+    Account Name: ACME Corporation
+    Account Number: 1234567890
+    Routing Number: 021000021
+
+Thank you for your business!
+
+================================================================================

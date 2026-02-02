@@ -1,0 +1,67 @@
+================================================================================
+                              PAYMENT RECEIPT
+================================================================================
+
+                         QUICK MART STORE
+                       567 Main Street
+                     Boston, MA 02108
+                   Tel: (617) 555-0199
+                   
+                  Store #: 0421
+                  Register: 03
+                  Cashier: Emily
+
+================================================================================
+             Transaction Receipt
+================================================================================
+
+Date: January 20, 2026
+Time: 2:34 PM
+Transaction #: TXN-84729301
+
+--------------------------------------------------------------------------------
+ITEMS PURCHASED:
+--------------------------------------------------------------------------------
+
+Organic Milk 1 Gal                              $5.99
+Whole Wheat Bread                               $3.49
+Fresh Bananas 2.5 lb @ $0.59/lb                 $1.48
+Greek Yogurt 32oz                               $6.99
+Orange Juice 64oz                               $4.29
+Free Range Eggs (12)                            $5.99
+Cheddar Cheese Block                            $7.49
+Organic Spinach                                 $4.99
+Chicken Breast 2.3 lb @ $8.99/lb              $20.68
+Pasta Sauce                                     $3.79
+Spaghetti 1lb                                   $1.99
+
+--------------------------------------------------------------------------------
+                                    SUBTOTAL:   $67.17
+                                    TAX (6.25%): $4.20
+                                    ========================
+                                    TOTAL:      $71.37
+
+PAYMENT METHOD: Visa Credit ****4521
+AUTH CODE: 847291
+CARD ENTRY: Chip
+
+--------------------------------------------------------------------------------
+
+                         THANK YOU!
+                   Please come again!
+                   
+         Rewards Points Earned: 71 pts
+         Total Points Balance: 1,247 pts
+         
+================================================================================
+         Customer Service: 1-800-555-MART
+           www.quickmart.com
+================================================================================
+
+              RETURN POLICY
+    Returns accepted within 30 days
+    with receipt for full refund.
+    
+    Perishable items are final sale.
+    
+================================================================================

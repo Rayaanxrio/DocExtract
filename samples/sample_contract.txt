@@ -1,0 +1,109 @@
+================================================================================
+                           SERVICE AGREEMENT CONTRACT
+================================================================================
+
+CONTRACT NO: CTR-2026-00789
+
+This Service Agreement ("Agreement") is entered into as of January 10, 2026
+("Effective Date") by and between:
+
+PARTY A (Service Provider):
+    Digital Solutions LLC
+    789 Tech Park Avenue
+    Austin, TX 78701
+    Tax ID: 12-3456789
+
+PARTY B (Client):
+    Global Enterprises Inc.
+    321 Corporate Boulevard
+    Chicago, IL 60601
+    Tax ID: 98-7654321
+
+================================================================================
+                               RECITALS
+================================================================================
+
+WHEREAS, Party A is engaged in the business of providing software development 
+and IT consulting services; and
+
+WHEREAS, Party B desires to engage Party A to provide certain services as 
+described herein;
+
+NOW, THEREFORE, in consideration of the mutual covenants and agreements 
+contained herein, the parties agree as follows:
+
+================================================================================
+                          ARTICLE 1: SERVICES
+================================================================================
+
+1.1 Scope of Services
+Party A agrees to provide the following services to Party B:
+    a) Custom software development
+    b) System integration services
+    c) Technical support and maintenance
+    d) Training and documentation
+
+1.2 Deliverables
+Party A shall deliver the following:
+    - Project specifications document
+    - Source code and documentation
+    - User training materials
+    - 90-day warranty support
+
+================================================================================
+                        ARTICLE 2: COMPENSATION
+================================================================================
+
+2.1 Contract Value
+The total contract value for services rendered shall be:
+
+    Base Contract Amount:                    $150,000.00
+    Optional Additional Services:             $25,000.00
+    ----------------------------------------------------
+    Maximum Contract Value:                  $175,000.00
+
+2.2 Payment Schedule
+    - 25% upon contract signing:              $37,500.00
+    - 25% upon milestone 1 completion:        $37,500.00
+    - 25% upon milestone 2 completion:        $37,500.00
+    - 25% upon final delivery:                $37,500.00
+
+================================================================================
+                           ARTICLE 3: TERM
+================================================================================
+
+3.1 Contract Duration
+This Agreement shall commence on the Effective Date and continue for a period 
+of twelve (12) months, unless terminated earlier in accordance with the 
+provisions herein.
+
+3.2 Renewal
+This Agreement may be renewed for additional one-year terms upon mutual 
+written agreement of both parties.
+
+================================================================================
+                        ARTICLE 4: TERMINATION
+================================================================================
+
+4.1 Termination for Convenience
+Either party may terminate this Agreement with thirty (30) days written notice.
+
+4.2 Termination for Cause
+Either party may terminate immediately upon material breach by the other party.
+
+================================================================================
+                          ARTICLE 5: SIGNATURES
+================================================================================
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date 
+first written above.
+
+PARTY A: Digital Solutions LLC        PARTY B: Global Enterprises Inc.
+
+Signature: _______________________    Signature: _______________________
+
+Name: Michael Johnson                 Name: Sarah Williams
+Title: CEO                           Title: VP of Technology
+Date: January 10, 2026               Date: January 10, 2026
+
+================================================================================
